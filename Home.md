@@ -2,6 +2,6 @@
 ## JK -- the real wiki is [>>here<<](https://birdnetwiki.pmcgui.xyz)
 
 I would love to have a list here of the places where BirdNET-system is listening.
-**If you're willing to be added to this list, please [shoot me an email](mailto:mcguirepr89@gmail.com) with your name (if you want) and where your BirdNET-system is listening, (or just the where). I hate social media, but I love birds and this project, so, Anonymity, it was nice knowing you!**
+**If you're willing to be added to this list, please [shoot me an email](mailto:mcguirepr89@gmail.com) with your name (if you want) and where your BirdNET-system is listening, (or just the where).** I hate social media, but I love birds and this project, so, Anonymity, it was nice knowing you!
 
 * Charlotte, NC -- Patrick McGuire -- Listening since 07/20/2021
