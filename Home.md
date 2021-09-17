@@ -6,3 +6,5 @@ I would love to have a list here of the places where BirdNET-system is listening
 
 * Charlotte, North Carolina -- Patrick McGuire -- Listening since 07/2021
 * Southern Vermont -- BW -- Listening since 09/2021
+* University of Applied Sciences HTW Dresden, Germany -- Frank DD4WH -- Experimenting since 09/2021
+* Finowfurt, Schorfheide, Germany -- nilspupils -- Almost there!
