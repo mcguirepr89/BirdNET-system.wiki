@@ -7,6 +7,6 @@
 * Charlotte, North Carolina, United States -- Patrick McGuire -- Listening since 07/2021
 * Southern Vermont, United States -- BW -- Listening since 09/2021
 * University of Applied Sciences HTW Dresden, Germany -- Frank DD4WH -- Experimenting since 09/2021
-* Finowfurt, Schorfheide, Germany -- nilspupils -- Almost there!
 * Johannesburg, South Africa -- DennisC -- Listening and learning since 09/2021
 * Wadrill, Saarland, Germany -- Christoph Lauer -- Testing and tinkering since 10/2021
+* Finowfurt, Schorfheide, Germany -- nilspupils -- Listening and testing since 10/2021
